@@ -1,0 +1,37 @@
+# Builds, downloaded tools and local packages
+/target/
+/dist/
+/.tools/
+*.exe
+*.dll
+*.pdb
+*.tar.gz
+*.zip
+*.bundle
+
+# Local settings, pairing material and diagnostic files
+.local/
+profiles/
+logs/
+*.mwb-profile
+*.cdmk-profile
+*.key
+*.pem
+*.p12
+*.pfx
+*.der
+*.log
+*.log.*
+.env
+.env.*
+/settings.toml
+/connection-*
+/docs/lan-km-environment.md
+
+# Editors and test caches
+.vscode/
+.idea/
+*.swp
+__pycache__/
+.DS_Store
+Thumbs.db

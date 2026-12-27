@@ -1,0 +1,6 @@
+# 以 --config settings.example.toml 載入，兩端的 port 需一致。
+port = 47832
+# 對端螢幕相對於 host 的位置，只在 host 端讀取。
+peer_side = "right"
+# 接收端游標移動的倍率，可設成 0.1 到 5.0。
+speed = 1.0
