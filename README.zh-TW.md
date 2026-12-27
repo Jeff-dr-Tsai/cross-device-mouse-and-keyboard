@@ -16,7 +16,13 @@
 
 主要使用情境是 Windows ↔ Linux。兩台 Windows 或兩台 Linux 使用相同通訊協定，仍待雙機實測。程式會傳送指標移動、按鍵、點擊與捲動事件，不傳送螢幕影像、剪貼簿或檔案。目前不支援多指桌面手勢、提權視窗和安全桌面。
 
-## 編譯與啟動
+## 下載與啟動
+
+前往[最新發布版本](https://github.com/Jeff-dr-Tsai/cross-device-mouse-and-keyboard/releases/latest)，依作業系統下載 Windows x64 的 ZIP 或 Linux x64 的 tar.gz。解壓後，Windows 執行 `cross-device-mouse-and-keyboard.exe`，Linux 在終端執行 `./cross-device-mouse-and-keyboard`。執行檔未簽章，使用前可用 `SHA256SUMS` 核對壓縮檔。
+
+[直接前往第一次連線](#第一次連線)
+
+## 從原始碼編譯
 
 安裝最新穩定版 Rust，並依照[建置指南](docs/development.md#native-builds)準備各平台需要的工具。在兩台電腦的專案根目錄執行以下指令。
 

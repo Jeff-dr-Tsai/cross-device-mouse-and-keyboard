@@ -16,7 +16,13 @@ Share a mouse, touchpad and keyboard between two computers on a private network.
 
 The main setup is Windows ↔ Linux. Two Windows or two Linux computers use the same protocol, but those combinations still need hardware testing. The app sends mouse movement, clicks, scrolling and key events. It does not stream the screen or share files or the clipboard. Multi-finger desktop gestures, elevated windows and secure desktops are unsupported.
 
-## Build and run
+## Download
+
+Open the [latest release](https://github.com/Jeff-dr-Tsai/cross-device-mouse-and-keyboard/releases/latest) and download the Windows x64 ZIP or Linux x64 tarball for each computer. Extract it and run `cross-device-mouse-and-keyboard.exe` on Windows or `./cross-device-mouse-and-keyboard` in a Linux terminal. The executables are unsigned. Check the archive against `SHA256SUMS` before running it.
+
+[Skip to first connection](#first-connection)
+
+## Build from source
 
 Install current stable Rust and the [native build prerequisites](docs/development.md#native-builds). From the repository root on each computer, run the following command.
 

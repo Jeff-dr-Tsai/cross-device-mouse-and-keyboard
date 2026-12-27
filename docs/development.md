@@ -29,6 +29,12 @@ Bootstrap needs network access. It installs Rust 1.101.0, the `x86_64-pc-windows
 
 The [dependency inventory](dependencies.md) includes every registry package in the lock graph, including target-specific and build dependencies. After a dependency update, fetch the new lock graph and run `python3 scripts/dependencies.py > docs/dependencies.md`. Review the applicable third-party notices and toolchain licenses before distributing binary builds.
 
+## Publish a release
+
+The Git tag and release title use `vMAJOR.MINOR.PATCH`. Cargo stores the corresponding version without the leading `v`. For example, Cargo version `0.3.0` is released as `v0.3.0`.
+
+For subsequent releases, update the Cargo version and lockfile, add bilingual notes under `docs/releases/<tag>.md` and merge the changes into `main`. In GitHub Actions, select **Build and test**, choose **Run workflow** on `main` and enter the tag. Use a new tag for each release. The workflow builds and tests both native executables, checks their versions, packages the archives and publishes them with `SHA256SUMS`. Ordinary pushes and pull requests only run checks.
+
 ## Testing on a LAN
 
 Use the [interactive guide](quick-start.md) or run the binary in a terminal with the following arguments. Substitute the actual IPv4 address displayed by the listener. Use the same mode and port at both ends.
